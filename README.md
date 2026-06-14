@@ -20,7 +20,7 @@ A simple Password Generator built using HTML, CSS, and JavaScript.
 
 ## Live Demo
 
-(Add GitHub Pages link here)
+[View Live Project](https://shashank4231.github.io/password-generator/)
 
 ## Author
 
